@@ -1,0 +1,26 @@
+{
+  "name": "JUNKYARD \u2014 3D Sculptural Salvage & Welding Sandbox",
+  "short_name": "junkyard",
+  "description": "Minimalist 3D sculptural salvage sandbox by Kai Kleinbard built with Three.js and Tone.js. Guide an articulated figure through a sprawling scrapyard to grab, carry, snap, and weld kinetic machines in crisp whitespace with generative ambient audio.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f5",
+  "theme_color": "#f7f7f5",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}
